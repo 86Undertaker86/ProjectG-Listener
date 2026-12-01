@@ -1,8 +1,9 @@
 # ForzaListener
 
-> ### ▶ [Open the Project G calculator](https://projectg.g-garage.workers.dev)
-> A free tuning calculator for Forza Horizon 6. Record a lap with ForzaListener, upload the
-> `.bin` there, and it tells you what to change in your tune and why. No sign-up needed.
+> ### ▶ [Open Project G: clans, events and tunes for Forza Horizon 6](https://projectg.g-garage.workers.dev)
+> A free site for FH6 players. Make a clan or ask to join one, post your clan's events, and copy
+> the tunes other players shared on each car's page. It also has a tuning calculator: record a
+> lap with ForzaListener, upload the `.bin`, and it tells you what to change in your tune and why.
 
 Records Forza Horizon 6 telemetry ("Data Out") to compact `.bin` files — the recordings the
 [Project G](https://projectg.g-garage.workers.dev) tuning calculator reads.
@@ -76,9 +77,11 @@ build_listener.bat
 
 ## Українською
 
-> ### ▶ [Відкрити калькулятор Project G](https://projectg.g-garage.workers.dev)
-> Безкоштовний калькулятор тюнінгу для Forza Horizon 6. Запишіть коло з ForzaListener,
-> завантажте туди `.bin` — і він підкаже, що змінити у вашому тюні й чому. Без реєстрації.
+> ### ▶ [Відкрити Project G: клани, івенти й тюни для Forza Horizon 6](https://projectg.g-garage.workers.dev)
+> Безкоштовний сайт для гравців FH6. Створіть клан або попросіться в чужий, публікуйте івенти
+> клану й беріть тюни, якими гравці поділилися на сторінці кожної машини. Є й калькулятор
+> тюнінгу: запишіть коло з ForzaListener, завантажте `.bin`, і він підкаже, що змінити у вашому
+> тюні й чому.
 
 Записує телеметрію Forza Horizon 6 («Data Out») у компактні файли `.bin` — саме їх читає
 калькулятор налаштувань [Project G](https://projectg.g-garage.workers.dev).
